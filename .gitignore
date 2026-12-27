@@ -1,0 +1,27 @@
+# Haskell / GHC build artifacts
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+*.hie
+*.prof
+*.hp
+*.aux
+*.eventlog
+
+# Cabal / Stack
+dist/
+dist-newstyle/
+.stack-work/
+*.cabal.sandbox
+cabal.sandbox.config
+
+# Compiled executables (common for single-file exercises)
+chall1
+double
+boolean-expression-parser
+
+# OS & editors
+.DS_Store
+*.swp
+*~
